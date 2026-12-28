@@ -1,0 +1,15 @@
+# 寶麗國際软件授权 —— 长连接配套 Worker 配置。
+# 点 README 里的 Deploy to Cloudflare 按钮部署时，Cloudflare 会读这份
+# 配置，自动把配套 Worker 和耐用对象（Durable Object）建好。
+# 光在网页粘贴代码建不出耐用对象，所以要用按钮部署这一次。
+name = "license-realtime"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[durable_objects.bindings]]
+name = "LICENSE_DO"
+class_name = "LicenseRealtime"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["LicenseRealtime"]

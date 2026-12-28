@@ -1,0 +1,1 @@
+{"description":"寶麗國際软件授权长连接配套 Worker（耐用对象）","devDependencies":{"wrangler":"^4.0.0"},"name":"license-realtime","private":true,"scripts":{"deploy":"wrangler deploy"},"version":"1.0.0"}
